@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bi-Weekly Budget</string>
+    <string name="title_activity_main">Bi-Weekly Budget</string>
+    <string name="package_name">com.biweekly.budget</string>
+    <string name="custom_url_scheme">com.biweekly.budget</string>
+</resources>
