@@ -1,0 +1,166 @@
+{
+  "activeCycleId": "cycle-2026-08-22",
+  "cycles": [
+    {
+      "id": "cycle-2026-08-22",
+      "title": "Bi-Weekly BUDGET",
+      "cycleDate": "22-12-2059",
+      "currency": "Rs",
+      "incomes": [
+        {
+          "id": "inc-2",
+          "name": "Salary ",
+          "amount": 17000,
+          "payDate": "22"
+        },
+        {
+          "id": "inc-1797182787408-537",
+          "name": "Salary ",
+          "payDate": "7",
+          "amount": 0,
+          "note": ""
+        }
+      ],
+      "savings": [
+        {
+          "id": "sav-1",
+          "name": "Emergency Reserve",
+          "amount": 0,
+          "target": 5000
+        },
+        {
+          "id": "sav-2",
+          "name": "[Savings item]",
+          "amount": 0,
+          "target": 0
+        },
+        {
+          "id": "sav-3",
+          "name": "[Savings item]",
+          "amount": 0,
+          "target": 0
+        },
+        {
+          "id": "sav-4",
+          "name": "[Savings item]",
+          "amount": 0,
+          "target": 0
+        },
+        {
+          "id": "sav-5",
+          "name": "[Savings item]",
+          "amount": 0,
+          "target": 0
+        },
+        {
+          "id": "sav-6",
+          "name": "[Savings item]",
+          "amount": 0,
+          "target": 0
+        }
+      ],
+      "expenses": [
+        {
+          "id": "exp-1797182419733-715",
+          "name": "Internet Bill",
+          "dueDate": "7",
+          "amount": 0,
+          "paid": true,
+          "category": "Utilities",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182405155-673",
+          "name": "Electricity Bill",
+          "dueDate": "7",
+          "amount": 0,
+          "paid": true,
+          "category": "Utilities",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182387984-97",
+          "name": "Milk",
+          "dueDate": "7",
+          "amount": 0,
+          "paid": true,
+          "category": "Food & Groceries",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182199225-417",
+          "name": "Personal use",
+          "dueDate": "7&22",
+          "amount": 1000,
+          "paid": true,
+          "category": "Personal",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182110036-500",
+          "name": "Vegetables",
+          "dueDate": "7&22",
+          "amount": 2500,
+          "paid": true,
+          "category": "Food & Groceries",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182064520-440",
+          "name": "Wife Pocket Money",
+          "dueDate": "7&22",
+          "amount": 1000,
+          "paid": true,
+          "category": "Family",
+          "entries": []
+        },
+        {
+          "id": "exp-1797182028978-363",
+          "name": "New Expense Item",
+          "dueDate": "7",
+          "amount": 0,
+          "paid": true,
+          "category": "Other",
+          "entries": []
+        },
+        {
+          "id": "exp-2",
+          "name": "Gass Bill",
+          "dueDate": "22",
+          "amount": 900,
+          "paid": true,
+          "category": "Utilities",
+          "entries": []
+        },
+        {
+          "id": "exp-5",
+          "name": "Groceries",
+          "dueDate": "22",
+          "amount": 4000,
+          "paid": true,
+          "category": "Food & Groceries",
+          "entries": []
+        },
+        {
+          "id": "exp-11",
+          "name": "Mobile Package",
+          "dueDate": "22",
+          "amount": 750,
+          "paid": true,
+          "category": "Telecom",
+          "entries": []
+        }
+      ],
+      "monthKey": "2059-12"
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "decimals": 0,
+    "firstPayDay": "7",
+    "secondPayDay": "22",
+    "autoRolloverUnpaid": false,
+    "payDateScope": "all",
+    "includeSharedDueDates": true
+  }
+}
